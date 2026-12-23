@@ -11,7 +11,7 @@ let package = Package(
         .executable(name: "UserDefaultClient", targets: ["UserDefaultClient"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/maniramezan/TestCommonsMacroTesting.git", from: "0.1.0"),
+        .package(url: "https://github.com/maniramezan/SwiftTestCommonsMacros.git", .upToNextMinor(from: "0.3.0")),
         .package(url: "https://github.com/swiftlang/swift-syntax.git", from: "603.0.1"),
         .package(url: "https://github.com/apple/swift-docc-plugin", from: "1.5.0"),
     ],
@@ -38,7 +38,7 @@ let package = Package(
         .testTarget(
             name: "UserDefaultTests",
             dependencies: [
-                "UserDefaultMacro", .product(name: "TestCommonsMacroTesting", package: "TestCommonsMacroTesting"),
+                "UserDefaultMacro", .product(name: "SwiftTestCommonsMacros", package: "SwiftTestCommonsMacros"),
                 .product(name: "SwiftSyntaxMacroExpansion", package: "swift-syntax"),
                 .product(name: "SwiftSyntaxMacrosGenericTestSupport", package: "swift-syntax"),
             ]

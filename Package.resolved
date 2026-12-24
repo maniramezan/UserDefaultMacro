@@ -1,5 +1,5 @@
 {
-  "originHash" : "414ce7306555cfe17b6906a919e7c4ed8c8b86a3f6507e0b2953074cef51d59e",
+  "originHash" : "53099df477e4b8f8651fcd3a050ae06469b2e20d6e874cf77282761082d30bdf",
   "pins" : [
     {
       "identity" : "swift-docc-plugin",
@@ -24,8 +24,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/swiftlang/swift-syntax.git",
       "state" : {
-        "revision" : "9de99a78f099e59caf2b2beec65a4c45d54b2081",
-        "version" : "603.0.1"
+        "revision" : "050f1a346fbbac0ca2cfb15a95274f7bd1cf0ccf",
+        "version" : "604.0.0"
       }
     },
     {

@@ -64,3 +64,6 @@ xcuserdata/
 **/xcshareddata/WorkspaceSettings.xcsettings
 
 # End of https://www.toptal.com/developers/gitignore/api/macos,swiftpm,swiftpackagemanager
+
+# Claude Code local settings
+.claude/settings.local.json

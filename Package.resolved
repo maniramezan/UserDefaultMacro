@@ -1,5 +1,5 @@
 {
-  "originHash" : "6cd1ffdbf3bde7e36f2462a1ec388a8ae650a855bd7f6353a246f07b1bef15b5",
+  "originHash" : "414ce7306555cfe17b6906a919e7c4ed8c8b86a3f6507e0b2953074cef51d59e",
   "pins" : [
     {
       "identity" : "swift-docc-plugin",
@@ -29,12 +29,12 @@
       }
     },
     {
-      "identity" : "testcommonsmacrotesting",
+      "identity" : "swifttestcommonsmacros",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/maniramezan/TestCommonsMacroTesting.git",
+      "location" : "https://github.com/maniramezan/SwiftTestCommonsMacros.git",
       "state" : {
-        "revision" : "0430cbef9461718f610bd95080e10c7e76038963",
-        "version" : "0.1.0"
+        "revision" : "5b586b5c60bbe3e7ca3989d47ffeb7c019fa03a8",
+        "version" : "0.3.0"
       }
     }
   ],
